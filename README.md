@@ -42,4 +42,4 @@ An AI-powered Deep Learning system that uses a custom CNN architecture (DF-Guard
    streamlit run app.py
 
 ## License
-This project is licensed under the MIT License.
+This project is licensed under the License.
