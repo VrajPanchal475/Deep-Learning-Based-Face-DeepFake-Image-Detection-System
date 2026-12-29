@@ -40,6 +40,3 @@ An AI-powered Deep Learning system that uses a custom CNN architecture (DF-Guard
 3. Run the application:
 
    streamlit run app.py
-
-## License
-This project is licensed under the License.
